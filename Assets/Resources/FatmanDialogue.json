@@ -1,0 +1,21 @@
+{
+    "dialogues": [
+      {
+        "speaker": "팻맨",
+        "sentence": "안녕 난 팻맨"
+      },
+      {
+        "speaker": "팻맨",
+        "sentence": "여긴 튜토리얼이다."
+      },
+      {
+        "speaker": "팻맨",
+        "sentence": "앞의 과정들을 수료해야 다음 단계로 갈 수 있다."
+      },
+    {
+        "speaker": "팻맨",
+        "sentence": "설명은 해줄테니 몸으로 익히도록."
+    }
+    ]
+  }
+  
